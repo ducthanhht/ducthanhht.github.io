@@ -134,7 +134,7 @@
 }
 
 .u-section-2 .u-text-6 {
-  margin: 20px auto 0 0;
+  margin: 20px 0 0;
 }
 
 .u-section-2 .u-text-7 {
@@ -142,7 +142,7 @@
 }
 
 .u-section-2 .u-text-8 {
-  margin: 20px auto 0 0;
+  margin: 20px 0 0 auto;
 }
 
 .u-section-2 .u-text-9 {
@@ -150,7 +150,7 @@
 }
 
 .u-section-2 .u-text-10 {
-  margin: 20px 0 0;
+  margin: 19px 0 0;
 }
 
 .u-section-2 .u-text-11 {
@@ -181,29 +181,29 @@
   }
 
   .u-section-2 .u-text-6 {
-    margin-right: 0;
+    margin-top: 314px;
   }
 
   .u-section-2 .u-text-7 {
-    margin-top: -28px;
-    margin-left: 0;
-  }
-
-  .u-section-2 .u-text-8 {
-    margin-top: 3px;
-  }
-
-  .u-section-2 .u-text-9 {
     margin-top: -65px;
     margin-left: 0;
   }
 
+  .u-section-2 .u-text-8 {
+    margin-top: -227px;
+  }
+
+  .u-section-2 .u-text-9 {
+    margin-top: -28px;
+    margin-left: 0;
+  }
+
   .u-section-2 .u-text-10 {
-    margin-top: 76px;
-    margin-bottom: 50px;
+    margin-top: 187px;
   }
 
   .u-section-2 .u-text-11 {
+    margin-top: 50px;
     margin-left: 0;
   }
 }
@@ -226,24 +226,23 @@
   }
 
   .u-section-2 .u-text-6 {
-    margin-right: auto;
+    margin-top: 313px;
   }
 
   .u-section-2 .u-text-7 {
-    margin-top: 0;
-  }
-
-  .u-section-2 .u-text-8 {
-    margin-top: -26px;
-  }
-
-  .u-section-2 .u-text-9 {
     margin-top: -94px;
   }
 
-  .u-section-2 .u-text-10 {
-    margin-top: 105px;
-    margin-bottom: 30px;
+  .u-section-2 .u-text-8 {
+    margin-top: -226px;
+  }
+
+  .u-section-2 .u-text-9 {
+    margin-top: 0;
+  }
+
+  .u-section-2 .u-text-11 {
+    margin-top: 30px;
   }
 }
 
@@ -264,20 +263,24 @@
     margin-right: 263px;
   }
 
+  .u-section-2 .u-text-6 {
+    margin-top: 304px;
+  }
+
   .u-section-2 .u-text-7 {
-    margin-top: 4px;
-  }
-
-  .u-section-2 .u-text-8 {
-    margin-top: -23px;
-  }
-
-  .u-section-2 .u-text-9 {
     margin-top: -97px;
   }
 
+  .u-section-2 .u-text-8 {
+    margin-top: -268px;
+  }
+
+  .u-section-2 .u-text-9 {
+    margin-top: 4px;
+  }
+
   .u-section-2 .u-text-10 {
-    margin-top: 102px;
+    margin-top: 238px;
   }
 }
 
@@ -298,19 +301,23 @@
     margin-right: 63px;
   }
 
+  .u-section-2 .u-text-6 {
+    margin-top: 380px;
+  }
+
   .u-section-2 .u-text-7 {
-    margin-top: 157px;
-  }
-
-  .u-section-2 .u-text-8 {
-    margin-top: -202px;
-  }
-
-  .u-section-2 .u-text-9 {
     margin-top: -250px;
   }
 
+  .u-section-2 .u-text-8 {
+    margin-top: -319px;
+  }
+
+  .u-section-2 .u-text-9 {
+    margin-top: 157px;
+  }
+
   .u-section-2 .u-text-10 {
-    margin-top: 281px;
+    margin-top: 213px;
   }
 }
