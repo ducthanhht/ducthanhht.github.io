@@ -138,11 +138,11 @@
 }
 
 .u-section-2 .u-text-7 {
-  margin: 11px 0 0 20px;
+  margin: 11px 20px 0 0;
 }
 
 .u-section-2 .u-text-8 {
-  margin: 20px 0 0 auto;
+  margin: 25px 0 0;
 }
 
 .u-section-2 .u-text-9 {
@@ -150,7 +150,7 @@
 }
 
 .u-section-2 .u-text-10 {
-  margin: 19px 0 0;
+  margin: 20px 0 0 auto;
 }
 
 .u-section-2 .u-text-11 {
@@ -181,29 +181,29 @@
   }
 
   .u-section-2 .u-text-6 {
-    margin-top: 314px;
+    margin-top: 498px;
   }
 
   .u-section-2 .u-text-7 {
+    margin-top: 50px;
+    margin-right: 0;
+  }
+
+  .u-section-2 .u-text-8 {
+    margin-top: -464px;
+  }
+
+  .u-section-2 .u-text-9 {
     margin-top: -65px;
     margin-left: 0;
   }
 
-  .u-section-2 .u-text-8 {
+  .u-section-2 .u-text-10 {
     margin-top: -227px;
   }
 
-  .u-section-2 .u-text-9 {
-    margin-top: -28px;
-    margin-left: 0;
-  }
-
-  .u-section-2 .u-text-10 {
-    margin-top: 187px;
-  }
-
   .u-section-2 .u-text-11 {
-    margin-top: 50px;
+    margin-top: -28px;
     margin-left: 0;
   }
 }
@@ -226,23 +226,27 @@
   }
 
   .u-section-2 .u-text-6 {
-    margin-top: 313px;
+    margin-top: 526px;
   }
 
   .u-section-2 .u-text-7 {
-    margin-top: -94px;
+    margin-top: 30px;
   }
 
   .u-section-2 .u-text-8 {
-    margin-top: -226px;
+    margin-top: -531px;
   }
 
   .u-section-2 .u-text-9 {
-    margin-top: 0;
+    margin-top: -94px;
+  }
+
+  .u-section-2 .u-text-10 {
+    margin-top: -226px;
   }
 
   .u-section-2 .u-text-11 {
-    margin-top: 30px;
+    margin-top: 0;
   }
 }
 
@@ -264,23 +268,23 @@
   }
 
   .u-section-2 .u-text-6 {
-    margin-top: 304px;
-  }
-
-  .u-section-2 .u-text-7 {
-    margin-top: -97px;
+    margin-top: 565px;
   }
 
   .u-section-2 .u-text-8 {
-    margin-top: -268px;
+    margin-top: -572px;
   }
 
   .u-section-2 .u-text-9 {
-    margin-top: 4px;
+    margin-top: -97px;
   }
 
   .u-section-2 .u-text-10 {
-    margin-top: 238px;
+    margin-top: -268px;
+  }
+
+  .u-section-2 .u-text-11 {
+    margin-top: 4px;
   }
 }
 
@@ -302,22 +306,23 @@
   }
 
   .u-section-2 .u-text-6 {
-    margin-top: 380px;
-  }
-
-  .u-section-2 .u-text-7 {
-    margin-top: -250px;
+    margin-top: 795px;
   }
 
   .u-section-2 .u-text-8 {
-    margin-top: -319px;
+    margin-top: -880px;
   }
 
   .u-section-2 .u-text-9 {
-    margin-top: 157px;
+    margin-top: -250px;
   }
 
   .u-section-2 .u-text-10 {
-    margin-top: 213px;
+    margin-top: -319px;
+  }
+
+  .u-section-2 .u-text-11 {
+    margin-top: 157px;
+    margin-bottom: -113px;
   }
 }
